@@ -1,0 +1,237 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.7">
+  <diagram name="Page-1" id="dZxQZnVp-b8lbdkhPDdn">
+    <mxGraphModel dx="1025" dy="459" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="DpLV_08jYbO9xyM-mwin-68" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="134.41" y="713.9215446920956" as="sourcePoint" />
+            <mxPoint x="134.41" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-67" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="264.41" y="713.9215446920956" as="sourcePoint" />
+            <mxPoint x="264.41" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-66" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="713.9215446920956" as="sourcePoint" />
+            <mxPoint x="400" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-65" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="519.41" y="713.9215446920956" as="sourcePoint" />
+            <mxPoint x="519.41" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-64" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="674.41" y="713.9215446920956" as="sourcePoint" />
+            <mxPoint x="674.41" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Customer" vertex="1">
+          <mxGeometry height="60" width="30" x="120" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-11" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="550" width="10" x="130" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-12" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="550" width="10" x="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-13" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="140" y="160" as="sourcePoint" />
+            <mxPoint x="260" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Try to use Google App" vertex="1">
+          <mxGeometry height="30" width="90" x="140" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-17" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="270" y="220" as="sourcePoint" />
+            <mxPoint x="390" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-18" connectable="0" parent="DpLV_08jYbO9xyM-mwin-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Request to G App" vertex="1">
+          <mxGeometry relative="1" x="-0.2611" y="2" as="geometry">
+            <mxPoint x="6" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-19" edge="1" parent="1" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="390" y="280" as="sourcePoint" />
+            <mxPoint x="270" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-20" connectable="0" parent="DpLV_08jYbO9xyM-mwin-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Send sso redirect request" vertex="1">
+          <mxGeometry relative="1" x="0.3444" y="-1" as="geometry">
+            <mxPoint x="21" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-21" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="670" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-22" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" target="DpLV_08jYbO9xyM-mwin-21" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="270" y="320" as="sourcePoint" />
+            <mxPoint x="390" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-23" connectable="0" parent="DpLV_08jYbO9xyM-mwin-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Send SAML auth request" vertex="1">
+          <mxGeometry relative="1" x="-0.2611" y="2" as="geometry">
+            <mxPoint x="52" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-24" edge="1" parent="1" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" target="DpLV_08jYbO9xyM-mwin-12" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="670" y="380" as="sourcePoint" />
+            <mxPoint x="550" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-25" connectable="0" parent="DpLV_08jYbO9xyM-mwin-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Return SAML response" vertex="1">
+          <mxGeometry relative="1" x="0.3444" y="-1" as="geometry">
+            <mxPoint x="69" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-27" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" target="DpLV_08jYbO9xyM-mwin-31" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="270" y="440" as="sourcePoint" />
+            <mxPoint x="420" y="442" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-28" connectable="0" parent="DpLV_08jYbO9xyM-mwin-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Forward SAML response" vertex="1">
+          <mxGeometry relative="1" x="-0.2611" y="2" as="geometry">
+            <mxPoint x="6" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-30" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="alt" vertex="1">
+          <mxGeometry height="260" width="540" x="60" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-31" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="250" width="10" x="515" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-32" edge="1" parent="1" source="DpLV_08jYbO9xyM-mwin-30" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.991;entryY=0.538;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.002;exitY=0.431;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="451.44" y="569.47" as="sourcePoint" />
+            <mxPoint x="600" y="569.74" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="valid user" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-36" edge="1" parent="1" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="515" y="490" as="sourcePoint" />
+            <mxPoint x="270" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-39" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="270" y="539.55" as="sourcePoint" />
+            <mxPoint x="390" y="539.55" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-40" connectable="0" parent="DpLV_08jYbO9xyM-mwin-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Redirect to destination" vertex="1">
+          <mxGeometry relative="1" x="-0.2611" y="2" as="geometry">
+            <mxPoint x="15" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-41" edge="1" parent="1" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="393.5" y="599.55" as="sourcePoint" />
+            <mxPoint x="270" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-43" edge="1" parent="1" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="515" y="660" as="sourcePoint" />
+            <mxPoint x="270" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Customer Browser" vertex="1">
+          <mxGeometry height="60" width="115" x="207.5" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Google App" vertex="1">
+          <mxGeometry height="60" width="101.5" x="347.75" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Google ACS" vertex="1">
+          <mxGeometry height="60" width="100" x="470" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Auth Serv" vertex="1">
+          <mxGeometry height="60" width="100" x="625" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-50" edge="1" parent="1" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="260" y="615" as="sourcePoint" />
+            <mxPoint x="140" y="615.45" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-51" connectable="0" parent="DpLV_08jYbO9xyM-mwin-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Welcome to Google App" vertex="1">
+          <mxGeometry relative="1" x="0.3444" y="-1" as="geometry">
+            <mxPoint x="21" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-52" edge="1" parent="1" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="260" y="680" as="sourcePoint" />
+            <mxPoint x="136.5" y="680.45" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Error Page" vertex="1">
+          <mxGeometry height="30" width="70" x="170" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-55" edge="1" parent="1" style="curved=1;endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="330" />
+              <mxPoint x="720" y="370" />
+            </Array>
+            <mxPoint x="680" y="330" as="sourcePoint" />
+            <mxPoint x="680" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Auth User" vertex="1">
+          <mxGeometry height="30" width="60" x="725" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-57" edge="1" parent="1" source="DpLV_08jYbO9xyM-mwin-31" style="curved=1;endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="575" y="405" />
+              <mxPoint x="565" y="445" />
+            </Array>
+            <mxPoint x="525" y="405" as="sourcePoint" />
+            <mxPoint x="525" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Verify Auth" vertex="1">
+          <mxGeometry height="30" width="60" x="570" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-69" edge="1" parent="1" style="curved=1;endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="453.5" y="230" />
+              <mxPoint x="443.5" y="270" />
+            </Array>
+            <mxPoint x="403.5" y="230" as="sourcePoint" />
+            <mxPoint x="403.5" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="generateAuthRequest" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="DpLV_08jYbO9xyM-mwin-16" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="400" width="10" x="393.5" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="k1HTrA679FuaM2Q4AyvI-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="else" vertex="1">
+          <mxGeometry height="30" width="60" x="455" y="580" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
